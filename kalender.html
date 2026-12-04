@@ -48,7 +48,7 @@
     }
 
     main {
-      max-width: 950px;
+      max-width: 1100px;
       margin: 30px auto;
       padding: 15px;
     }
@@ -59,37 +59,22 @@
 
     .intro {
       text-align: center;
-      margin-bottom: 30px;
+      margin-bottom: 25px;
     }
 
-    .section {
+    .match-section {
       background: #f7f4fc;
       padding: 20px;
-      margin: 25px 0;
       border-radius: 12px;
+      margin-bottom: 25px;
     }
 
-    .section h2 {
-      margin-top: 0;
-    }
-
-    .widget {
-      background: white;
-      padding: 15px;
+    .match-frame {
+      width: 100%;
+      height: 1100px;
+      border: none;
       border-radius: 10px;
-      min-height: 250px;
-    }
-
-    .notice {
-      color: #666;
-      font-size: 14px;
-    }
-
-    .external {
-      display: inline-block;
-      color: #5b21b6;
-      font-weight: bold;
-      margin-top: 12px;
+      background: white;
     }
 
     footer {
@@ -119,63 +104,22 @@
   <div class="intro">
     <h2>Wedstrijdkalender</h2>
     <p>
-      Volg de Jupiler Pro League:
-      live wedstrijden, afgelopen matchen en komende wedstrijden.
+      Volg alle wedstrijden van de Jupiler Pro League.
+      Bekijk live scores, afgelopen matchen en komende wedstrijden.
     </p>
   </div>
 
-  <div class="section">
-    <h2>🔴 Live, uitslagen en programma</h2>
-
-    <div class="widget">
-
-      <a
-        class="fm-widget"
-        href="https://football-mania.com/nl/fixtures/BelgiumProLeague"
-        data-league="BelgiumProLeague"
-        data-lang="nl">
-        Jupiler Pro League live scores via Football Mania
-      </a>
-
-      <script async src="https://football-mania.com/widget.js"></script>
-
-    </div>
-
-    <p class="notice">
-      De externe widget haalt de wedstrijdgegevens op.
-      Live scores en speelminuten worden automatisch vernieuwd.
-    </p>
-
-    <a class="external"
-       href="https://football-mania.com/nl/fixtures/BelgiumProLeague"
-       target="_blank">
-       Bekijk alle wedstrijden en uitslagen
-    </a>
-  </div>
-
-  <div class="section">
+  <div class="match-section">
+    <h2>🔴 Live wedstrijden</h2>
     <h2>📅 Komende wedstrijden</h2>
-    <p>
-      Bekijk het volledige programma van de Jupiler Pro League,
-      met datums en aftrapuren.
-    </p>
-    <a class="external"
-       href="https://www.proleague.be/jpl"
-       target="_blank">
-       Bekijk het officiële wedstrijdprogramma
-    </a>
-  </div>
-
-  <div class="section">
     <h2>🏁 Afgelopen wedstrijden</h2>
-    <p>
-      Bekijk de gespeelde wedstrijden en hun eindstanden.
-    </p>
-    <a class="external"
-       href="https://football-mania.com/nl/fixtures/BelgiumProLeague"
-       target="_blank">
-       Bekijk de uitslagen
-    </a>
+
+    <iframe
+      class="match-frame"
+      src="https://voetbaluitslagen.be/voetbalcompetities/belgie/jupiler-pro-league/"
+      title="Jupiler Pro League wedstrijden en uitslagen"
+      loading="lazy">
+    </iframe>
   </div>
 
 </main>
