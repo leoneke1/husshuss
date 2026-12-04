@@ -8,79 +8,163 @@
   <title>HUSSHUSS</title>
 
   <style>
+    * {
+      box-sizing: border-box;
+    }
+
     body {
       margin: 0;
-      background: #10051f;
-      color: white;
       font-family: Arial, sans-serif;
-      text-align: center;
+      background: #100020;
+      color: white;
+      transition: 0.3s;
     }
 
     header {
+      background: #240044;
       padding: 25px;
-      background: #190a2b;
+      text-align: center;
+      border-bottom: 2px solid #a855ff;
     }
 
-    h1 {
-      color: #c084fc;
-      font-size: 45px;
+    header h1 {
+      margin: 0;
+      color: #c77dff;
+      font-size: 38px;
+      letter-spacing: 5px;
     }
 
     nav {
-      padding: 20px;
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      padding: 18px;
+      background: #19002e;
     }
 
-    nav a {
-      color: white;
-      margin: 12px;
-      text-decoration: none;
-    }
-
-    .hero {
-      padding: 80px 15px;
-    }
-
-    button {
-      background: #9333ea;
+    nav button {
+      background: #7625bd;
       color: white;
       border: none;
-      padding: 15px 25px;
+      padding: 12px 22px;
       border-radius: 10px;
+      cursor: pointer;
+      font-size: 15px;
+    }
+
+    nav button:hover {
+      background: #a855ff;
+    }
+
+    main {
+      max-width: 850px;
+      margin: 50px auto;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .panel {
+      background: #260044;
+      border: 1px solid #843dcc;
+      border-radius: 18px;
+      padding: 35px 20px;
+      margin-top: 20px;
+      box-shadow: 0 0 25px #59009955;
+    }
+
+    .panel h2 {
+      color: #d5a5ff;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    .theme-button {
+      background: #7625bd;
+      color: white;
+      padding: 12px 20px;
+      border: none;
+      border-radius: 10px;
+      margin: 8px;
       cursor: pointer;
     }
 
-    section {
-      padding: 35px;
-      margin: 20px;
-      background: #190a2b;
-      border-radius: 15px;
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #bda2d5;
     }
   </style>
 </head>
 
 <body>
+
   <header>
     <h1>HUSSHUSS</h1>
-    <nav>
-      <a href="#home">Home</a>
-      <a href="#games">Games</a>
-      <a href="#themes">Themes</a>
-    </nav>
+    <p>Welcome to my world</p>
   </header>
 
-  <main>
-    <div class="hero" id="home">
-      <h2>WELCOME TO HUSSHUSS</h2>
-      <p>Your own digital world.</p>
-      <button onclick="alert('Welcome to HUSSHUSS!')">
-        ENTER WEBSITE
-      </button>
-    </div> 
+  <nav>
+    <button onclick="showPage('home')">Home</button>
+    <button onclick="showPage('website')">Website</button>
+    <button onclick="showPage('theme')">Theme</button>
+  </nav>
 
-    <section id="themes">
-      <h2>🎨 THEMES</h2>
-      <p>Choose your own style soon!</p>
+  <main>
+    <section id="home" class="panel">
+      <h2>Welcome to HUSSHUSS 💜</h2>
+      <p>Discover my own little corner of the internet.</p>
+      <p>More exciting things are coming!</p>
+    </section>
+
+    <section id="website" class="panel hidden">
+      <h2>My Website 🌐</h2>
+      <p>Welcome to the official HUSSHUSS website!</p>
+      <p>This is where everything comes together.</p>
+    </section>
+
+    <section id="theme" class="panel hidden">
+      <h2>Choose your Theme 🎨</h2>
+      <p>Change the look of HUSSHUSS!</p>
+
+      <button class="theme-button" onclick="changeTheme('#100020','#c77dff')">
+        Purple
+      </button>
+
+      <button class="theme-button" onclick="changeTheme('#071c30','#53c8ff')">
+        Blue
+      </button>
+
+      <button class="theme-button" onclick="changeTheme('#101010','#ffffff')">
+        Black
+      </button>
+
+      <button class="theme-button" onclick="changeTheme('#241000','#ffb347')">
+        Orange
+      </button>
     </section>
   </main>
+
+  <footer>
+    © 2026 HUSSHUSS
+  </footer>
+
+  <script>
+    function showPage(page) {
+      document.querySelectorAll('main section').forEach(section => {
+        section.classList.add('hidden');
+      });
+
+      document.getElementById(page).classList.remove('hidden');
+    }
+
+    function changeTheme(background, accent) {
+      document.body.style.background = background;
+      document.querySelector('header h1').style.color = accent;
+    }
+  </script>
+
 </body>
 </html>
