@@ -4,39 +4,87 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Geschiedenis Anderlecht | HUSSHUSS</title>
+  <title>Anderlecht Geschiedenis | HUSSHUSS</title>
 
   <style>
+    * {
+      box-sizing: border-box;
+    }
+
     body {
       margin: 0;
       font-family: Arial, sans-serif;
-      background: white;
-      color: #222;
+      background: #fff;
+      color: #252525;
+      line-height: 1.6;
     }
 
     header {
       background: #5b21b6;
       color: white;
       text-align: center;
-      padding: 25px;
+      padding: 35px 15px;
+    }
+
+    header h1 {
+      font-size: 38px;
+      margin: 0;
+    }
+
+    header p {
+      margin-bottom: 0;
+    }
+
+    nav {
+      background: #f3edfc;
+      text-align: center;
+      padding: 15px;
+    }
+
+    nav a {
+      display: inline-block;
+      background: #5b21b6;
+      color: white;
+      padding: 11px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
     }
 
     main {
-      max-width: 850px;
+      max-width: 950px;
       margin: 30px auto;
-      padding: 20px;
+      padding: 0 18px;
     }
 
     h2 {
       color: #5b21b6;
+      margin-top: 35px;
+    }
+
+    .intro {
+      text-align: center;
+      margin: 30px 0;
+    }
+
+    .hero-image {
+      width: 100%;
+      max-height: 390px;
+      object-fit: cover;
+      border-radius: 14px;
+    }
+
+    .timeline {
+      border-left: 4px solid #5b21b6;
+      margin: 30px 0;
+      padding-left: 22px;
     }
 
     .moment {
-      border-left: 5px solid #5b21b6;
-      padding: 12px 18px;
-      margin: 22px 0;
       background: #f7f4fc;
-      border-radius: 6px;
+      padding: 18px;
+      border-radius: 12px;
+      margin-bottom: 25px;
     }
 
     .moment h3 {
@@ -44,93 +92,156 @@
       margin-top: 0;
     }
 
-    a {
-      display: inline-block;
-      margin: 10px 0;
-      padding: 12px 18px;
-      background: #5b21b6;
-      color: white;
-      text-decoration: none;
-      border-radius: 8px;
+    .moment img {
+      width: 100%;
+      max-height: 300px;
+      object-fit: cover;
+      border-radius: 9px;
+      margin-top: 10px;
+    }
+
+    .caption {
+      font-size: 12px;
+      color: #666;
+    }
+
+    .trophies {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 15px;
+      margin: 25px 0;
+    }
+
+    .trophy {
+      background: #f3edfc;
+      border-radius: 12px;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .trophy strong {
+      display: block;
+      color: #5b21b6;
+      font-size: 30px;
+    }
+
+    .photo-gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 15px;
+    }
+
+    .photo-gallery img {
+      width: 100%;
+      height: 190px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .source {
+      color: #5b21b6;
       font-weight: bold;
     }
 
     footer {
+      background: #5b21b6;
+      color: white;
       text-align: center;
-      padding: 20px;
-      color: #777;
+      padding: 22px;
+      margin-top: 45px;
     }
   </style>
 </head>
 
 <body>
 
-  <header>
-    <h1>HUSSHUSS</h1>
-    <p>De geschiedenis van RSC Anderlecht</p>
-  </header>
+<header>
+  <h1>HUSSHUSS</h1>
+  <p>De geschiedenis van RSC Anderlecht 💜</p>
+</header>
 
-  <main>
+<nav>
+  <a href="index.html">← Terug naar Home</a>
+</nav>
 
-    <a href="index.html">← Terug naar Home</a>
+<main>
 
-    <h2>30 jaar RSC Anderlecht (1996–2026)</h2>
-
+  <div class="intro">
+    <h2>30 jaar paars-witte geschiedenis</h2>
     <p>
-      RSC Anderlecht is een van de succesvolste voetbalclubs
-      van België. Ontdek hieronder enkele belangrijke momenten
-      uit de recente geschiedenis van paars-wit.
+      Van grote kampioenschappen tot moeilijke periodes:
+      ontdek de geschiedenis van RSC Anderlecht tussen 1996 en 2026.
     </p>
+  </div>
+
+  <img
+    class="hero-image"
+    src="https://commons.wikimedia.org/wiki/Special:FilePath/RSC%20Anderlecht%20-%20Club%20Brugge%20(3%20april%202010).JPG"
+    alt="RSC Anderlecht tegen Club Brugge in 2010">
+
+  <h2>De tijdlijn van Anderlecht</h2>
+
+  <div class="timeline">
 
     <div class="moment">
-      <h3>1996–1999</h3>
+      <h3>1996–1999 – Een nieuwe periode</h3>
       <p>
-        Anderlecht blijft een vaste topclub in het Belgische voetbal
-        en bouwt verder aan zijn sterke reputatie.
+        Anderlecht blijft een belangrijke club in het Belgische voetbal.
+        De club bouwt verder aan haar traditie en strijdt mee voor de prijzen.
       </p>
     </div>
 
     <div class="moment">
-      <h3>2000 – Kampioen!</h3>
+      <h3>2000 – Belgisch kampioen</h3>
       <p>
-        Anderlecht verovert de Belgische landstitel.
+        Anderlecht wint opnieuw de Belgische landstitel.
+        Paars-wit begint aan een sterke periode rond de eeuwwisseling.
       </p>
     </div>
 
     <div class="moment">
-      <h3>2001 – Opnieuw kampioen!</h3>
+      <h3>2001 – Twee titels op rij</h3>
       <p>
-        Paars-wit verlengt zijn kampioenstitel.
+        Anderlecht verlengt zijn kampioenstitel en bewijst opnieuw
+        zijn sterke positie in België.
       </p>
     </div>
 
     <div class="moment">
-      <h3>2004 – Een nieuwe titel</h3>
+      <h3>2004 – Opnieuw de beste van België</h3>
       <p>
-        Anderlecht wordt opnieuw Belgisch landskampioen.
+        De club verovert opnieuw het Belgische kampioenschap.
       </p>
     </div>
 
     <div class="moment">
-      <h3>2006 en 2007 – Twee titels</h3>
+      <h3>2006 en 2007 – Een sterke ploeg</h3>
       <p>
-        De club wint opnieuw twee landstitels op rij.
+        Anderlecht wordt twee seizoenen na elkaar landskampioen.
+        De club blijft een vaste waarde aan de Belgische top.
       </p>
     </div>
 
     <div class="moment">
       <h3>2010 – De 30ste landstitel</h3>
       <p>
-        Een bijzonder moment: Anderlecht behaalt zijn
-        dertigste Belgische landstitel.
+        Een bijzonder moment in de clubgeschiedenis:
+        Anderlecht behaalt zijn dertigste Belgische landstitel.
+      </p>
+      <img
+        src="https://commons.wikimedia.org/wiki/Special:FilePath/RSC%20Anderlecht%20-%20Club%20Brugge%20(3%20april%202010).JPG"
+        alt="Anderlecht tegen Club Brugge in 2010">
+      <p class="caption">
+        Foto: wedstrijd RSC Anderlecht – Club Brugge, 2010.
+        <a class="source" href="https://commons.wikimedia.org/wiki/Category:RSC_Anderlecht" target="_blank">Wikimedia Commons</a>
       </p>
     </div>
 
     <div class="moment">
       <h3>2012, 2013 en 2014 – Drie keer kampioen</h3>
       <p>
-        Anderlecht schrijft geschiedenis met drie
-        opeenvolgende landstitels.
+        Anderlecht wint drie opeenvolgende Belgische landstitels.
+        Een van de meest succesvolle periodes van de recente clubgeschiedenis.
       </p>
     </div>
 
@@ -138,41 +249,95 @@
       <h3>2017 – De 34ste landstitel</h3>
       <p>
         Anderlecht wordt voor de 34ste keer Belgisch kampioen.
-        Dit is voorlopig de meest recente landstitel.
+        Tot vandaag is dit de meest recente landstitel van de club.
       </p>
     </div>
 
     <div class="moment">
-      <h3>2019 – Lotto Park</h3>
+      <h3>2019 – Het stadion wordt Lotto Park</h3>
       <p>
         Het stadion van Anderlecht krijgt de naam Lotto Park.
+        Het blijft de thuisbasis van paars-wit.
+      </p>
+      <img
+        src="https://commons.wikimedia.org/wiki/Special:FilePath/Lotto%20Parc.jpg"
+        alt="Lotto Park, het stadion van Anderlecht">
+      <p class="caption">
+        Lotto Park. Foto: Robinandre, Wikimedia Commons, CC BY-SA 4.0.
       </p>
     </div>
 
     <div class="moment">
-      <h3>2020–2026 – Een nieuwe generatie</h3>
+      <h3>2020–2026 – Bouwen aan de toekomst</h3>
       <p>
-        Anderlecht werkt aan een nieuwe succesvolle periode
-        en blijft inzetten op jong talent.
+        Anderlecht werkt aan een nieuwe succesvolle periode.
+        Jong talent, de jeugdopleiding en de terugkeer naar de Belgische top
+        blijven belangrijke onderdelen van het verhaal.
       </p>
     </div>
 
-    <h2>De prijzenkast</h2>
+  </div>
 
-    <ul>
-      <li>34 Belgische landstitels</li>
-      <li>9 Belgische bekers</li>
-      <li>13 Belgische Supercups</li>
-      <li>Europese trofeeën</li>
-    </ul>
+  <h2>De Europese geschiedenis</h2>
 
-    <a href="index.html">← Terug naar Home</a>
+  <p>
+    Ook vóór de periode van deze tijdlijn schreef Anderlecht Europese geschiedenis.
+    De club won de Europacup II in 1976 en 1978 en de UEFA Cup in 1983.
+  </p>
 
-  </main>
+  <p>
+    <a class="source"
+       href="https://www.rsca.be/nl/club/history"
+       target="_blank">
+       Bekijk de officiële clubgeschiedenis
+    </a>
+  </p>
 
-  <footer>
-    HUSSHUSS © 2026
-  </footer>
+  <h2>De prijzenkast</h2>
+
+  <div class="trophies">
+    <div class="trophy">
+      <strong>34</strong>
+      Belgische landstitels
+    </div>
+
+    <div class="trophy">
+      <strong>9</strong>
+      Belgische bekers
+    </div>
+
+    <div class="trophy">
+      <strong>13</strong>
+      Belgische Supercups
+    </div>
+
+    <div class="trophy">
+      <strong>3</strong>
+      Grote Europese trofeeën
+    </div>
+  </div>
+
+  <h2>Lotto Park</h2>
+
+  <div class="photo-gallery">
+    <img
+      src="https://commons.wikimedia.org/wiki/Special:FilePath/Lotto%20Parc.jpg"
+      alt="Lotto Park">
+    <img
+      src="https://commons.wikimedia.org/wiki/Special:FilePath/RSC%20Anderlecht%2001.jpg"
+      alt="Het stadion van Anderlecht">
+  </div>
+
+  <p class="caption">
+    Stadionfoto's: Wikimedia Commons.
+    Controleer de licentie en naamsvermelding bij gebruik.
+  </p>
+
+</main>
+
+<footer>
+  HUSSHUSS © 2026 – Paars-wit voor altijd 💜
+</footer>
 
 </body>
 </html>
