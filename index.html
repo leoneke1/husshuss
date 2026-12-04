@@ -21,42 +21,20 @@ body {
 
 header {
   text-align: center;
-  padding: 28px;
-  border-bottom: 2px solid #7625bd;
+  padding: 30px;
+  border-bottom: 3px solid #7625bd;
 }
 
 header h1 {
   color: #7625bd;
-  letter-spacing: 5px;
-  font-size: 38px;
+  letter-spacing: 6px;
+  font-size: 40px;
   margin: 0;
-}
-
-nav {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 10px;
-  padding: 18px;
-  background: #f7f2fc;
-}
-
-button {
-  background: #7625bd;
-  color: white;
-  border: none;
-  border-radius: 9px;
-  padding: 12px 20px;
-  cursor: pointer;
-}
-
-button:hover {
-  background: #501080;
 }
 
 main {
   max-width: 1000px;
-  margin: 30px auto;
+  margin: 35px auto;
   padding: 15px;
 }
 
@@ -64,8 +42,7 @@ main {
   background: white;
   border: 1px solid #e5d7f2;
   border-radius: 15px;
-  padding: 22px;
-  margin-bottom: 20px;
+  padding: 25px;
   box-shadow: 0 3px 15px #0000000c;
 }
 
@@ -73,18 +50,10 @@ h2 {
   color: #7625bd;
 }
 
-.hidden {
-  display: none;
-}
-
 #stand-widget {
   width: 100%;
   min-height: 650px;
   overflow-x: auto;
-}
-
-.theme-button {
-  margin: 5px;
 }
 
 footer {
@@ -102,20 +71,7 @@ footer {
   <p>Welcome to my world 💜</p>
 </header>
 
-<nav>
-  <button onclick="showPage('home')">Home</button>
-  <button onclick="showPage('website')">Website</button>
-  <button onclick="showPage('theme')">Theme</button>
-</nav>
-
 <main>
-
-<section id="home">
-
-  <div class="panel">
-    <h2>Welcome to HUSSHUSS 💜</h2>
-    <p>Ontdek mijn website en volg de Belgische competitie!</p>
-  </div>
 
   <div class="panel">
     <h2>⚽ Jupiler Pro League</h2>
@@ -137,51 +93,11 @@ footer {
     </div>
   </div>
 
-</section>
-
-<section id="website" class="panel hidden">
-  <h2>My Website 🌐</h2>
-  <p>Welkom op HUSSHUSS!</p>
-</section>
-
-<section id="theme" class="panel hidden">
-  <h2>Choose your Theme 🎨</h2>
-
-  <button class="theme-button"
-    onclick="changeBackground('white')">
-    White
-  </button>
-
-  <button class="theme-button"
-    onclick="changeBackground('#f3e8ff')">
-    Light Purple
-  </button>
-
-  <button class="theme-button"
-    onclick="changeBackground('#eeeeee')">
-    Grey
-  </button>
-</section>
-
 </main>
 
 <footer>
   © 2026 HUSSHUSS
 </footer>
-
-<script>
-function showPage(page) {
-  document.querySelectorAll('main section').forEach(section => {
-    section.classList.add('hidden');
-  });
-
-  document.getElementById(page).classList.remove('hidden');
-}
-
-function changeBackground(color) {
-  document.body.style.background = color;
-}
-</script>
 
 </body>
 </html>
