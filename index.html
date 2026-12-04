@@ -42,14 +42,29 @@
     }
 
     main {
-      max-width: 850px;
+      max-width: 900px;
       margin: 30px auto;
       padding: 20px;
-      text-align: center;
     }
 
     h2 {
       color: #5b21b6;
+      text-align: center;
+    }
+
+    .klassement {
+      margin-top: 30px;
+      padding: 20px;
+      background: #f7f4fc;
+      border-radius: 12px;
+      text-align: center;
+    }
+
+    .widget {
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      min-height: 100px;
     }
   </style>
 </head>
@@ -66,8 +81,22 @@
 
   <main>
     <h2>Welkom op HUSSHUSS!</h2>
-    <p>Ontdek hier meer over RSC Anderlecht.</p>
+    <p style="text-align:center;">
+      Alles over voetbal en de Jupiler Pro League.
+    </p>
+
+    <section class="klassement">
+      <h2>Jupiler Pro League Klassement</h2>
+
+      <div class="widget">
+        <p>Het klassement wordt hieronder geladen.</p>
+        <div id="ranking"></div>
+      </div>
+    </section>
   </main>
+
+  <script src="https://voetbaluitslagen.be/ranking.min.js"></script>
 
 </body>
 </html>
+
