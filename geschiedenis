@@ -1,0 +1,178 @@
+
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Geschiedenis Anderlecht | HUSSHUSS</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: white;
+      color: #222;
+    }
+
+    header {
+      background: #5b21b6;
+      color: white;
+      text-align: center;
+      padding: 25px;
+    }
+
+    main {
+      max-width: 850px;
+      margin: 30px auto;
+      padding: 20px;
+    }
+
+    h2 {
+      color: #5b21b6;
+    }
+
+    .moment {
+      border-left: 5px solid #5b21b6;
+      padding: 12px 18px;
+      margin: 22px 0;
+      background: #f7f4fc;
+      border-radius: 6px;
+    }
+
+    .moment h3 {
+      color: #5b21b6;
+      margin-top: 0;
+    }
+
+    a {
+      display: inline-block;
+      margin: 10px 0;
+      padding: 12px 18px;
+      background: #5b21b6;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #777;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>HUSSHUSS</h1>
+    <p>De geschiedenis van RSC Anderlecht</p>
+  </header>
+
+  <main>
+
+    <a href="index.html">← Terug naar Home</a>
+
+    <h2>30 jaar RSC Anderlecht (1996–2026)</h2>
+
+    <p>
+      RSC Anderlecht is een van de succesvolste voetbalclubs
+      van België. Ontdek hieronder enkele belangrijke momenten
+      uit de recente geschiedenis van paars-wit.
+    </p>
+
+    <div class="moment">
+      <h3>1996–1999</h3>
+      <p>
+        Anderlecht blijft een vaste topclub in het Belgische voetbal
+        en bouwt verder aan zijn sterke reputatie.
+      </p>
+    </div>
+
+    <div class="moment">
+      <h3>2000 – Kampioen!</h3>
+      <p>
+        Anderlecht verovert de Belgische landstitel.
+      </p>
+    </div>
+
+    <div class="moment">
+      <h3>2001 – Opnieuw kampioen!</h3>
+      <p>
+        Paars-wit verlengt zijn kampioenstitel.
+      </p>
+    </div>
+
+    <div class="moment">
+      <h3>2004 – Een nieuwe titel</h3>
+      <p>
+        Anderlecht wordt opnieuw Belgisch landskampioen.
+      </p>
+    </div>
+
+    <div class="moment">
+      <h3>2006 en 2007 – Twee titels</h3>
+      <p>
+        De club wint opnieuw twee landstitels op rij.
+      </p>
+    </div>
+
+    <div class="moment">
+      <h3>2010 – De 30ste landstitel</h3>
+      <p>
+        Een bijzonder moment: Anderlecht behaalt zijn
+        dertigste Belgische landstitel.
+      </p>
+    </div>
+
+    <div class="moment">
+      <h3>2012, 2013 en 2014 – Drie keer kampioen</h3>
+      <p>
+        Anderlecht schrijft geschiedenis met drie
+        opeenvolgende landstitels.
+      </p>
+    </div>
+
+    <div class="moment">
+      <h3>2017 – De 34ste landstitel</h3>
+      <p>
+        Anderlecht wordt voor de 34ste keer Belgisch kampioen.
+        Dit is voorlopig de meest recente landstitel.
+      </p>
+    </div>
+
+    <div class="moment">
+      <h3>2019 – Lotto Park</h3>
+      <p>
+        Het stadion van Anderlecht krijgt de naam Lotto Park.
+      </p>
+    </div>
+
+    <div class="moment">
+      <h3>2020–2026 – Een nieuwe generatie</h3>
+      <p>
+        Anderlecht werkt aan een nieuwe succesvolle periode
+        en blijft inzetten op jong talent.
+      </p>
+    </div>
+
+    <h2>De prijzenkast</h2>
+
+    <ul>
+      <li>34 Belgische landstitels</li>
+      <li>9 Belgische bekers</li>
+      <li>13 Belgische Supercups</li>
+      <li>Europese trofeeën</li>
+    </ul>
+
+    <a href="index.html">← Terug naar Home</a>
+
+  </main>
+
+  <footer>
+    HUSSHUSS © 2026
+  </footer>
+
+</body>
+</html>
