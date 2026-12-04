@@ -8,7 +8,9 @@
 <title>HUSSHUSS</title>
 
 <style>
-* { box-sizing: border-box; }
+* {
+  box-sizing: border-box;
+}
 
 body {
   margin: 0;
@@ -19,7 +21,7 @@ body {
 
 header {
   text-align: center;
-  padding: 28px;
+  padding: 30px;
   background: white;
   border-bottom: 2px solid #7625bd;
 }
@@ -47,9 +49,12 @@ button {
   border-radius: 9px;
   padding: 12px 20px;
   cursor: pointer;
+  font-size: 15px;
 }
 
-button:hover { background: #501080; }
+button:hover {
+  background: #501080;
+}
 
 main {
   max-width: 1000px;
@@ -65,19 +70,28 @@ main {
   box-shadow: 0 3px 15px #0000000c;
 }
 
-.hidden { display: none; }
-
-h2 { color: #7625bd; }
-
-iframe {
-  width: 100%;
-  height: 750px;
-  border: 1px solid #ddd;
-  border-radius: 10px;
-  background: white;
+.hidden {
+  display: none;
 }
 
-.theme-button { margin: 5px; }
+h2 {
+  color: #7625bd;
+}
+
+#stand-widget {
+  width: 100%;
+  min-height: 500px;
+  overflow-x: auto;
+  margin-top: 20px;
+}
+
+#stand-widget a {
+  color: #7625bd;
+}
+
+.theme-button {
+  margin: 5px;
+}
 
 footer {
   text-align: center;
@@ -91,7 +105,7 @@ footer {
 
 <header>
   <h1>HUSSHUSS</h1>
-  <p>Welcome to my world</p>
+  <p>Welcome to my world 💜</p>
 </header>
 
 <nav>
@@ -106,50 +120,65 @@ footer {
 <section id="home" class="panel">
   <h2>Welcome to HUSSHUSS 💜</h2>
   <p>Discover my own little corner of the internet.</p>
+  <p>Voetbal, plezier en nog veel meer!</p>
 </section>
 
 <section id="website" class="panel hidden">
   <h2>My Website 🌐</h2>
-  <p>Welcome to HUSSHUSS!</p>
+  <p>Welcome to the official HUSSHUSS website!</p>
 </section>
 
 <section id="stand" class="panel hidden">
   <h2>⚽ Jupiler Pro League</h2>
-  <p>Bekijk het actuele klassement.</p>
+  <p>Het actuele klassement van de Belgische competitie.</p>
 
-  <iframe
-    src="https://tactix.football/standings?country=belgium&league=144&season=2026"
-    title="Jupiler Pro League klassement">
-  </iframe>
+  <div id="stand-widget">
+    <script
+      src="https://voetbaluitslagen.be/ranking.min.js"
+      async>
+    </script>
 
-  <p>
-    Werkt het klassement niet in dit venster?
-    <a href="https://tactix.football/standings?country=belgium&league=144&season=2026"
-       target="_blank" rel="noopener">
-       Bekijk de live stand hier.
+    <a
+      href="https://voetbaluitslagen.be/"
+      data-league="jupiler-pro-league"
+      data-lang="nl"
+      data-style="light">
+      Jupiler Pro League
     </a>
-  </p>
+  </div>
 </section>
 
 <section id="theme" class="panel hidden">
   <h2>Choose your Theme 🎨</h2>
+
   <button class="theme-button"
-    onclick="changeBackground('white')">White</button>
+    onclick="changeBackground('white')">
+    White
+  </button>
+
   <button class="theme-button"
-    onclick="changeBackground('#f3e8ff')">Light Purple</button>
+    onclick="changeBackground('#f3e8ff')">
+    Light Purple
+  </button>
+
   <button class="theme-button"
-    onclick="changeBackground('#eeeeee')">Grey</button>
+    onclick="changeBackground('#eeeeee')">
+    Grey
+  </button>
 </section>
 
 </main>
 
-<footer>© 2026 HUSSHUSS</footer>
+<footer>
+  © 2026 HUSSHUSS
+</footer>
 
 <script>
 function showPage(page) {
   document.querySelectorAll('main section').forEach(section => {
     section.classList.add('hidden');
   });
+
   document.getElementById(page).classList.remove('hidden');
 }
 
