@@ -1,0 +1,188 @@
+
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wedstrijdkalender | HUSSHUSS</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: white;
+      color: #222;
+    }
+
+    header {
+      background: #5b21b6;
+      color: white;
+      text-align: center;
+      padding: 28px 15px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 36px;
+    }
+
+    nav {
+      background: #f7f4fc;
+      padding: 15px;
+      text-align: center;
+    }
+
+    nav a {
+      display: inline-block;
+      background: #5b21b6;
+      color: white;
+      padding: 11px 18px;
+      margin: 4px;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+
+    main {
+      max-width: 950px;
+      margin: 30px auto;
+      padding: 15px;
+    }
+
+    h2 {
+      color: #5b21b6;
+    }
+
+    .intro {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .section {
+      background: #f7f4fc;
+      padding: 20px;
+      margin: 25px 0;
+      border-radius: 12px;
+    }
+
+    .section h2 {
+      margin-top: 0;
+    }
+
+    .widget {
+      background: white;
+      padding: 15px;
+      border-radius: 10px;
+      min-height: 250px;
+    }
+
+    .notice {
+      color: #666;
+      font-size: 14px;
+    }
+
+    .external {
+      display: inline-block;
+      color: #5b21b6;
+      font-weight: bold;
+      margin-top: 12px;
+    }
+
+    footer {
+      background: #5b21b6;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>HUSSHUSS</h1>
+  <p>Jupiler Pro League – Wedstrijdkalender ⚽</p>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="geschiedenis.html">Geschiedenis</a>
+</nav>
+
+<main>
+
+  <div class="intro">
+    <h2>Wedstrijdkalender</h2>
+    <p>
+      Volg de Jupiler Pro League:
+      live wedstrijden, afgelopen matchen en komende wedstrijden.
+    </p>
+  </div>
+
+  <div class="section">
+    <h2>🔴 Live, uitslagen en programma</h2>
+
+    <div class="widget">
+
+      <a
+        class="fm-widget"
+        href="https://football-mania.com/nl/fixtures/BelgiumProLeague"
+        data-league="BelgiumProLeague"
+        data-lang="nl">
+        Jupiler Pro League live scores via Football Mania
+      </a>
+
+      <script async src="https://football-mania.com/widget.js"></script>
+
+    </div>
+
+    <p class="notice">
+      De externe widget haalt de wedstrijdgegevens op.
+      Live scores en speelminuten worden automatisch vernieuwd.
+    </p>
+
+    <a class="external"
+       href="https://football-mania.com/nl/fixtures/BelgiumProLeague"
+       target="_blank">
+       Bekijk alle wedstrijden en uitslagen
+    </a>
+  </div>
+
+  <div class="section">
+    <h2>📅 Komende wedstrijden</h2>
+    <p>
+      Bekijk het volledige programma van de Jupiler Pro League,
+      met datums en aftrapuren.
+    </p>
+    <a class="external"
+       href="https://www.proleague.be/jpl"
+       target="_blank">
+       Bekijk het officiële wedstrijdprogramma
+    </a>
+  </div>
+
+  <div class="section">
+    <h2>🏁 Afgelopen wedstrijden</h2>
+    <p>
+      Bekijk de gespeelde wedstrijden en hun eindstanden.
+    </p>
+    <a class="external"
+       href="https://football-mania.com/nl/fixtures/BelgiumProLeague"
+       target="_blank">
+       Bekijk de uitslagen
+    </a>
+  </div>
+
+</main>
+
+<footer>
+  HUSSHUSS © 2026 – Paars-wit voor altijd 💜
+</footer>
+
+</body>
+</html>
