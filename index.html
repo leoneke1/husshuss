@@ -2,102 +2,72 @@
 <!DOCTYPE html>
 <html lang="nl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow">
-<title>HUSSHUSS</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HUSSHUSS</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: white;
+      color: #222;
+    }
 
-<style>
-* {
-  box-sizing: border-box;
-}
+    header {
+      background: #5b21b6;
+      color: white;
+      text-align: center;
+      padding: 25px;
+    }
 
-body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  background: white;
-  color: #252033;
-}
+    nav {
+      text-align: center;
+      padding: 18px;
+      background: #f7f4fc;
+    }
 
-header {
-  text-align: center;
-  padding: 30px;
-  border-bottom: 3px solid #7625bd;
-}
+    nav a {
+      display: inline-block;
+      margin: 5px;
+      padding: 12px 20px;
+      background: #5b21b6;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+    }
 
-header h1 {
-  color: #7625bd;
-  letter-spacing: 6px;
-  font-size: 40px;
-  margin: 0;
-}
+    nav a:hover {
+      background: #42158c;
+    }
 
-main {
-  max-width: 1000px;
-  margin: 35px auto;
-  padding: 15px;
-}
+    main {
+      max-width: 850px;
+      margin: 30px auto;
+      padding: 20px;
+      text-align: center;
+    }
 
-.panel {
-  background: white;
-  border: 1px solid #e5d7f2;
-  border-radius: 15px;
-  padding: 25px;
-  box-shadow: 0 3px 15px #0000000c;
-}
-
-h2 {
-  color: #7625bd;
-}
-
-#stand-widget {
-  width: 100%;
-  min-height: 650px;
-  overflow-x: auto;
-}
-
-footer {
-  text-align: center;
-  padding: 25px;
-  color: #777;
-}
-</style>
+    h2 {
+      color: #5b21b6;
+    }
+  </style>
 </head>
-
 <body>
 
-<header>
-  <h1>HUSSHUSS</h1>
-  <p>Welcome to my world 💜</p>
-</header>
+  <header>
+    <h1>HUSSHUSS</h1>
+    <p>Voetbalnieuws en meer</p>
+  </header>
 
-<main>
+  <nav>
+    <a href="geschiedenis.html">Geschiedenis</a>
+  </nav>
 
-  <div class="panel">
-    <h2>⚽ Jupiler Pro League</h2>
-    <p>Het actuele klassement</p>
-
-    <div id="stand-widget">
-      <script
-        src="https://voetbaluitslagen.be/ranking.min.js"
-        async>
-      </script>
-
-      <a
-        href="https://voetbaluitslagen.be/"
-        data-league="jupiler-pro-league"
-        data-lang="nl"
-        data-style="light">
-        Jupiler Pro League
-      </a>
-    </div>
-  </div>
-
-</main>
-
-<footer>
-  © 2026 HUSSHUSS
-</footer>
+  <main>
+    <h2>Welkom op HUSSHUSS!</h2>
+    <p>Ontdek hier meer over RSC Anderlecht.</p>
+  </main>
 
 </body>
 </html>
