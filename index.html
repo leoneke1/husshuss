@@ -5,6 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>HUSSHUSS</title>
+
   <style>
     body {
       margin: 0;
@@ -37,12 +38,8 @@
       font-weight: bold;
     }
 
-    nav a:hover {
-      background: #42158c;
-    }
-
     main {
-      max-width: 900px;
+      max-width: 950px;
       margin: 30px auto;
       padding: 20px;
     }
@@ -57,17 +54,17 @@
       padding: 20px;
       background: #f7f4fc;
       border-radius: 12px;
-      text-align: center;
     }
 
-    .widget {
+    .ranking-widget {
       background: white;
-      padding: 20px;
+      padding: 15px;
       border-radius: 8px;
-      min-height: 100px;
+      overflow-x: auto;
     }
   </style>
 </head>
+
 <body>
 
   <header>
@@ -81,6 +78,7 @@
 
   <main>
     <h2>Welkom op HUSSHUSS!</h2>
+
     <p style="text-align:center;">
       Alles over voetbal en de Jupiler Pro League.
     </p>
@@ -88,15 +86,24 @@
     <section class="klassement">
       <h2>Jupiler Pro League Klassement</h2>
 
-      <div class="widget">
-        <p>Het klassement wordt hieronder geladen.</p>
-        <div id="ranking"></div>
+      <div class="ranking-widget">
+
+        <a
+          href="https://voetbaluitslagen.be/"
+          data-league="jupiler-pro-league"
+          data-lang="nl"
+          data-style="light">
+          Voetbaluitslagen
+        </a>
+
       </div>
     </section>
   </main>
 
-  <script src="https://voetbaluitslagen.be/ranking.min.js"></script>
+  <script
+    src="https://voetbaluitslagen.be/ranking.min.js"
+    async>
+  </script>
 
 </body>
 </html>
-
