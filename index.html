@@ -2,169 +2,161 @@
 <!DOCTYPE html>
 <html lang="nl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="robots" content="noindex, nofollow">
-  <title>HUSSHUSS</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>HUSSHUSS</title>
 
-  <style>
-    * {
-      box-sizing: border-box;
-    }
+<style>
+* { box-sizing: border-box; }
 
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: #100020;
-      color: white;
-      transition: 0.3s;
-    }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: white;
+  color: #252033;
+}
 
-    header {
-      background: #240044;
-      padding: 25px;
-      text-align: center;
-      border-bottom: 2px solid #a855ff;
-    }
+header {
+  text-align: center;
+  padding: 28px;
+  background: white;
+  border-bottom: 2px solid #7625bd;
+}
 
-    header h1 {
-      margin: 0;
-      color: #c77dff;
-      font-size: 38px;
-      letter-spacing: 5px;
-    }
+header h1 {
+  color: #7625bd;
+  letter-spacing: 5px;
+  margin: 0;
+  font-size: 38px;
+}
 
-    nav {
-      display: flex;
-      justify-content: center;
-      gap: 12px;
-      flex-wrap: wrap;
-      padding: 18px;
-      background: #19002e;
-    }
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 18px;
+  background: #f7f2fc;
+}
 
-    nav button {
-      background: #7625bd;
-      color: white;
-      border: none;
-      padding: 12px 22px;
-      border-radius: 10px;
-      cursor: pointer;
-      font-size: 15px;
-    }
+button {
+  background: #7625bd;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  padding: 12px 20px;
+  cursor: pointer;
+}
 
-    nav button:hover {
-      background: #a855ff;
-    }
+button:hover { background: #501080; }
 
-    main {
-      max-width: 850px;
-      margin: 50px auto;
-      padding: 20px;
-      text-align: center;
-    }
+main {
+  max-width: 1000px;
+  margin: 35px auto;
+  padding: 15px;
+}
 
-    .panel {
-      background: #260044;
-      border: 1px solid #843dcc;
-      border-radius: 18px;
-      padding: 35px 20px;
-      margin-top: 20px;
-      box-shadow: 0 0 25px #59009955;
-    }
+.panel {
+  background: white;
+  border: 1px solid #e5d7f2;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 3px 15px #0000000c;
+}
 
-    .panel h2 {
-      color: #d5a5ff;
-    }
+.hidden { display: none; }
 
-    .hidden {
-      display: none;
-    }
+h2 { color: #7625bd; }
 
-    .theme-button {
-      background: #7625bd;
-      color: white;
-      padding: 12px 20px;
-      border: none;
-      border-radius: 10px;
-      margin: 8px;
-      cursor: pointer;
-    }
+iframe {
+  width: 100%;
+  height: 750px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background: white;
+}
 
-    footer {
-      text-align: center;
-      padding: 25px;
-      color: #bda2d5;
-    }
-  </style>
+.theme-button { margin: 5px; }
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #777;
+}
+</style>
 </head>
 
 <body>
 
-  <header>
-    <h1>HUSSHUSS</h1>
-    <p>Welcome to my world</p>
-  </header>
+<header>
+  <h1>HUSSHUSS</h1>
+  <p>Welcome to my world</p>
+</header>
 
-  <nav>
-    <button onclick="showPage('home')">Home</button>
-    <button onclick="showPage('website')">Website</button>
-    <button onclick="showPage('theme')">Theme</button>
-  </nav>
+<nav>
+  <button onclick="showPage('home')">Home</button>
+  <button onclick="showPage('website')">Website</button>
+  <button onclick="showPage('stand')">Jupiler Pro League</button>
+  <button onclick="showPage('theme')">Theme</button>
+</nav>
 
-  <main>
-    <section id="home" class="panel">
-      <h2>Welcome to HUSSHUSS 💜</h2>
-      <p>Discover my own little corner of the internet.</p>
-      <p>More exciting things are coming!</p>
-    </section>
+<main>
 
-    <section id="website" class="panel hidden">
-      <h2>My Website 🌐</h2>
-      <p>Welcome to the official HUSSHUSS website!</p>
-      <p>This is where everything comes together.</p>
-    </section>
+<section id="home" class="panel">
+  <h2>Welcome to HUSSHUSS 💜</h2>
+  <p>Discover my own little corner of the internet.</p>
+</section>
 
-    <section id="theme" class="panel hidden">
-      <h2>Choose your Theme 🎨</h2>
-      <p>Change the look of HUSSHUSS!</p>
+<section id="website" class="panel hidden">
+  <h2>My Website 🌐</h2>
+  <p>Welcome to HUSSHUSS!</p>
+</section>
 
-      <button class="theme-button" onclick="changeTheme('#100020','#c77dff')">
-        Purple
-      </button>
+<section id="stand" class="panel hidden">
+  <h2>⚽ Jupiler Pro League</h2>
+  <p>Bekijk het actuele klassement.</p>
 
-      <button class="theme-button" onclick="changeTheme('#071c30','#53c8ff')">
-        Blue
-      </button>
+  <iframe
+    src="https://tactix.football/standings?country=belgium&league=144&season=2026"
+    title="Jupiler Pro League klassement">
+  </iframe>
 
-      <button class="theme-button" onclick="changeTheme('#101010','#ffffff')">
-        Black
-      </button>
+  <p>
+    Werkt het klassement niet in dit venster?
+    <a href="https://tactix.football/standings?country=belgium&league=144&season=2026"
+       target="_blank" rel="noopener">
+       Bekijk de live stand hier.
+    </a>
+  </p>
+</section>
 
-      <button class="theme-button" onclick="changeTheme('#241000','#ffb347')">
-        Orange
-      </button>
-    </section>
-  </main>
+<section id="theme" class="panel hidden">
+  <h2>Choose your Theme 🎨</h2>
+  <button class="theme-button"
+    onclick="changeBackground('white')">White</button>
+  <button class="theme-button"
+    onclick="changeBackground('#f3e8ff')">Light Purple</button>
+  <button class="theme-button"
+    onclick="changeBackground('#eeeeee')">Grey</button>
+</section>
 
-  <footer>
-    © 2026 HUSSHUSS
-  </footer>
+</main>
 
-  <script>
-    function showPage(page) {
-      document.querySelectorAll('main section').forEach(section => {
-        section.classList.add('hidden');
-      });
+<footer>© 2026 HUSSHUSS</footer>
 
-      document.getElementById(page).classList.remove('hidden');
-    }
+<script>
+function showPage(page) {
+  document.querySelectorAll('main section').forEach(section => {
+    section.classList.add('hidden');
+  });
+  document.getElementById(page).classList.remove('hidden');
+}
 
-    function changeTheme(background, accent) {
-      document.body.style.background = background;
-      document.querySelector('header h1').style.color = accent;
-    }
-  </script>
+function changeBackground(color) {
+  document.body.style.background = color;
+}
+</script>
 
 </body>
 </html>
