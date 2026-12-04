@@ -8,9 +8,7 @@
 <title>HUSSHUSS</title>
 
 <style>
-* {
-  box-sizing: border-box;
-}
+* { box-sizing: border-box; }
 
 body {
   margin: 0;
@@ -21,16 +19,15 @@ body {
 
 header {
   text-align: center;
-  padding: 30px;
-  background: white;
+  padding: 28px;
   border-bottom: 2px solid #7625bd;
 }
 
 header h1 {
   color: #7625bd;
   letter-spacing: 5px;
-  margin: 0;
   font-size: 38px;
+  margin: 0;
 }
 
 nav {
@@ -49,16 +46,11 @@ button {
   border-radius: 9px;
   padding: 12px 20px;
   cursor: pointer;
-  font-size: 15px;
-}
-
-button:hover {
-  background: #501080;
 }
 
 main {
   max-width: 1000px;
-  margin: 35px auto;
+  margin: 30px auto;
   padding: 15px;
 }
 
@@ -66,32 +58,20 @@ main {
   background: white;
   border: 1px solid #e5d7f2;
   border-radius: 15px;
-  padding: 25px;
+  padding: 22px;
+  margin-bottom: 20px;
   box-shadow: 0 3px 15px #0000000c;
 }
 
-.hidden {
-  display: none;
-}
-
-h2 {
-  color: #7625bd;
-}
+h2 { color: #7625bd; }
 
 #stand-widget {
   width: 100%;
   min-height: 500px;
   overflow-x: auto;
-  margin-top: 20px;
 }
 
-#stand-widget a {
-  color: #7625bd;
-}
-
-.theme-button {
-  margin: 5px;
-}
+.theme-button { margin: 5px; }
 
 footer {
   text-align: center;
@@ -111,75 +91,56 @@ footer {
 <nav>
   <button onclick="showPage('home')">Home</button>
   <button onclick="showPage('website')">Website</button>
-  <button onclick="showPage('stand')">Jupiler Pro League</button>
   <button onclick="showPage('theme')">Theme</button>
 </nav>
 
 <main>
 
-<section id="home" class="panel">
-  <h2>Welcome to HUSSHUSS 💜</h2>
-  <p>Discover my own little corner of the internet.</p>
-  <p>Voetbal, plezier en nog veel meer!</p>
-</section>
+<section id="home">
+  <div class="panel">
+    <h2>Welcome to HUSSHUSS 💜</h2>
+    <p>Ontdek de voetbalstand van de Jupiler Pro League!</p>
+  </div>
 
-<section id="website" class="panel hidden">
-  <h2>My Website 🌐</h2>
-  <p>Welcome to the official HUSSHUSS website!</p>
-</section>
+  <div class="panel">
+    <h2>⚽ Jupiler Pro League — Klassement</h2>
+    <p>De actuele rangschikking.</p>
 
-<section id="stand" class="panel hidden">
-  <h2>⚽ Jupiler Pro League</h2>
-  <p>Het actuele klassement van de Belgische competitie.</p>
-
-  <div id="stand-widget">
-    <script
-      src="https://voetbaluitslagen.be/ranking.min.js"
-      async>
-    </script>
-
-    <a
-      href="https://voetbaluitslagen.be/"
-      data-league="jupiler-pro-league"
-      data-lang="nl"
-      data-style="light">
-      Jupiler Pro League
-    </a>
+    <div id="stand-widget">
+      <a href="https://scoremondo.com/en/competition/belgium-pro-league-557/standings"
+         target="_blank" rel="noopener">
+        Bekijk het actuele klassement van de Jupiler Pro League
+      </a>
+    </div>
   </div>
 </section>
 
-<section id="theme" class="panel hidden">
+<section id="website" class="panel" hidden>
+  <h2>My Website 🌐</h2>
+  <p>Welkom op HUSSHUSS!</p>
+</section>
+
+<section id="theme" class="panel" hidden>
   <h2>Choose your Theme 🎨</h2>
-
   <button class="theme-button"
-    onclick="changeBackground('white')">
-    White
-  </button>
-
+    onclick="changeBackground('white')">White</button>
   <button class="theme-button"
-    onclick="changeBackground('#f3e8ff')">
-    Light Purple
-  </button>
-
+    onclick="changeBackground('#f3e8ff')">Light Purple</button>
   <button class="theme-button"
-    onclick="changeBackground('#eeeeee')">
-    Grey
-  </button>
+    onclick="changeBackground('#eeeeee')">Grey</button>
 </section>
 
 </main>
 
-<footer>
-  © 2026 HUSSHUSS
-</footer>
+<footer>© 2026 HUSSHUSS</footer>
 
 <script>
 function showPage(page) {
   document.querySelectorAll('main section').forEach(section => {
-    section.classList.add('hidden');
+    section.hidden = true;
   });
 
-  document.getElementById(page).classList.remove('hidden');
+  document.getElementById(page).hidden = false;
 }
 
 function changeBackground(color) {
